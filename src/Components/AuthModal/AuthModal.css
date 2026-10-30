@@ -24,7 +24,6 @@
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
   background-clip: text;
-  animation: gradient-shift 3s ease infinite;
 }
 
 .auth-subtitle {
@@ -217,21 +216,6 @@
 .switch-btn:hover {
   color: #45b7d1;
   text-decoration: underline;
-}
-
-/* 動畫 - 保留一些動畫，但移除重複的覆蓋層動畫 */
-@keyframes gradient-shift {
-  0% {
-    background-position: 0% 50%;
-  }
-
-  50% {
-    background-position: 100% 50%;
-  }
-
-  100% {
-    background-position: 0% 50%;
-  }
 }
 
 /* 響應式設計 - 移除模態視窗的響應式樣式，因為由 ModalContainer 處理 */

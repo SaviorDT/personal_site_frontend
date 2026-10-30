@@ -126,7 +126,6 @@
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
   background-clip: text;
-  animation: gradient-shift 3s ease infinite;
 }
 
 .logo-effect {
@@ -138,7 +137,6 @@
   height: 100%;
   background: radial-gradient(circle, rgba(255, 107, 107, 0.3) 0%, transparent 70%);
   border-radius: 50%;
-  animation: pulse 2s ease-in-out infinite;
 }
 
 .nav-menu {
@@ -242,11 +240,6 @@
 }
 
 /* 動畫關鍵幀 */
-@keyframes gradient-shift {
-  0% { background-position: 0% 50%; }
-  50% { background-position: 100% 50%; }
-  100% { background-position: 0% 50%; }
-}
 
 @keyframes pulse {
   0% {
