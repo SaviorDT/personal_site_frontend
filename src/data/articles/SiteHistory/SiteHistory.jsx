@@ -16,12 +16,6 @@ const SiteHistory = () => {
 
   return (
     <>
-      {/* 極光背景 - 多層效果 */}
-      <div className="aurora-background">
-        <div className="aurora-layer-tertiary"></div>
-        <div className="aurora-particles"></div>
-      </div>
-
       <section className="article-intro">
         <p className="lead-paragraph">
           每個網站背後都有屬於它的故事。從第一行程式碼的誕生，到如今的成果，
