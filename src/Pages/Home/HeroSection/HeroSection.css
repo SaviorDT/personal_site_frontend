@@ -54,7 +54,7 @@
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
   background-clip: text;
-  animation: gradient-shift 4s ease infinite, fadeInUp 1s ease-out 0.7s both;
+  animation: fadeInUp 1s ease-out 0.7s both;
   position: relative;
 }
 
@@ -220,12 +220,10 @@
 
 .avatar-ring {
   border-color: #ff6b6b;
-  animation: rotate 20s linear infinite;
 }
 
 .avatar-ring-2 {
   border-color: #4ecdc4;
-  animation: rotate 15s linear infinite reverse;
   transform: scale(1.1);
 }
 
@@ -263,7 +261,6 @@
 .element {
   position: absolute;
   font-size: 2rem;
-  animation: float 6s ease-in-out infinite;
 }
 
 .element-1 {
@@ -320,15 +317,9 @@
   border-left: 8px solid transparent;
   border-right: 8px solid transparent;
   border-top: 12px solid currentColor;
-  animation: bounce 2s infinite;
 }
 
 /* 動畫關鍵幀 */
-@keyframes gradient-shift {
-  0% { background-position: 0% 50%; }
-  50% { background-position: 100% 50%; }
-  100% { background-position: 0% 50%; }
-}
 
 @keyframes slideInLeft {
   from {
@@ -368,19 +359,6 @@
   to { width: 100%; }
 }
 
-@keyframes rotate {
-  from { transform: rotate(0deg); }
-  to { transform: rotate(360deg); }
-}
-
-@keyframes float {
-  0%, 100% {
-    transform: translateY(0) rotate(0deg);
-  }
-  50% {
-    transform: translateY(-20px) rotate(180deg);
-  }
-}
 
 @keyframes bounce {
   0%, 20%, 50%, 80%, 100% {

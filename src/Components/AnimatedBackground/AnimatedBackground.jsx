@@ -7,11 +7,6 @@ const AnimatedBackground = () => {
       <div className="stars"></div>
       <div className="twinkling"></div>
       <div className="clouds"></div>
-      <div className="floating-particles">
-        {Array.from({ length: 15 }, (_, i) => (
-          <div key={i} className={`particle particle-${i + 1}`}></div>
-        ))}
-      </div>
     </div>
   );
 };

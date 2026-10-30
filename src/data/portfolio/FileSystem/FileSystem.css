@@ -104,7 +104,6 @@
     background-repeat: repeat;
     background-size: 220px 220px;
     opacity: 0.6;
-    animation: fs-stars 60s linear infinite;
 }
 
 .fs-root::after {
@@ -118,33 +117,12 @@
     background-repeat: no-repeat;
     background-size: 120% 120%, 120% 120%, auto;
     background-position: 0% 0%, 100% 0%, 50% -20%;
-    animation: fs-beams-pos 28s ease-in-out infinite alternate;
-}
-
-@keyframes fs-stars {
-    from {
-        transform: translateY(0);
-    }
-
-    to {
-        transform: translateY(-150px);
-    }
 }
 
 /* 讓內容位於特效層之上 */
 .fs-root>* {
     position: relative;
     z-index: 1;
-}
-
-@keyframes fs-beams-pos {
-    0% {
-        background-position: 0% 0%, 100% 0%, 50% -20%;
-    }
-
-    100% {
-        background-position: -2% -1%, 98% -1%, 48% -22%;
-    }
 }
 
 .fs-header {

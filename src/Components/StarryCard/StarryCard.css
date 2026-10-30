@@ -36,17 +36,6 @@
         radial-gradient(1px 1px at 160px 30px, rgba(143, 179, 255, 0.7), transparent);
     background-repeat: repeat;
     background-size: 200px 100px;
-    animation: twinkle 4s ease-in-out infinite alternate;
-}
-
-@keyframes twinkle {
-    0% {
-        opacity: 0.3;
-    }
-
-    100% {
-        opacity: 0.8;
-    }
 }
 
 /* 卡片內容區域 */
