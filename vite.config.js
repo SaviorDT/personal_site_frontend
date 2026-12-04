@@ -11,6 +11,12 @@ export default defineConfig({
     allowedHosts: [
       'dltsai.com'
     ],
+    proxy: {
+      '/api': {
+        target: 'http://backend.com',
+        changeOrigin: false
+      }
+    },
     hmr: {
       protocol: 'wss',
       host: 'frontend-dev.dltsai.com',

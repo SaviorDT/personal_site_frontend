@@ -20,7 +20,7 @@ const DEFAULT_DURATION = '7d';
 // 組出這個站慣用的短網址格式（跟 UrlShortener.jsx 的 handleCopy 一致）：
 // frontend 網域根路徑 + key，實際跳轉由 catch-all 路由的 UrlRedirect 頁面處理。
 const buildShortUrl = (key) => {
-    const baseUrl = import.meta.env.VITE_BASE_URL || window.location.origin;
+    const baseUrl = window.location.origin;
     return `${baseUrl}/${key}`;
 };
 

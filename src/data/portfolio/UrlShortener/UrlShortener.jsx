@@ -131,8 +131,8 @@ const UrlShortener = () => {
     // 複製到剪貼簿
     const handleCopy = async (shortKey) => {
         try {
-            // 從環境變數獲取基礎 URL，並組合完整的短網址
-            const baseUrl = import.meta.env.VITE_BASE_URL || window.location.origin;
+            // 以當前網域為基礎組合完整的短網址
+            const baseUrl = window.location.origin;
             const fullUrl = `${baseUrl}/${shortKey}`;
             await navigator.clipboard.writeText(fullUrl);
             setSuccess('已複製到剪貼簿！');

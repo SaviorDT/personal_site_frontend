@@ -1,7 +1,7 @@
 // API 配置
 const apiConfig = {
-  // 根據環境變數決定 API 基礎 URL
-  API_BASE_URL: import.meta.env.VITE_API_URL,
+  // API 基礎 URL（相對路徑，由當前網域 / dev proxy 轉發到後端）
+  API_BASE_URL: '/api',
 
   // 請求超時時間 (毫秒)
   TIMEOUT: 10000,
