@@ -55,5 +55,12 @@ export default defineConfig({
     globals: true,
     environment: 'jsdom',
     setupFiles: './src/setupTests.js',
+    poolOptions: {
+      forks: {
+        // Node 25+ 預設啟用 Web Storage，沒有 --localstorage-file 時 localStorage 為 undefined，
+        // 且會蓋過 jsdom 的實作；關掉它讓測試使用 jsdom 的 localStorage。
+        execArgv: ['--no-experimental-webstorage'],
+      },
+    },
   }
 })
