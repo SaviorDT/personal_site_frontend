@@ -11,8 +11,8 @@
   flex-direction: column;
   height: 100%;
   position: relative;
-  backdrop-filter: blur(8px); /* 添加背景模糊效果 */
   -webkit-backdrop-filter: blur(8px); /* Safari 支援 */
+  backdrop-filter: blur(8px); /* 添加背景模糊效果 */
   border: 1px solid rgba(255, 255, 255, 0.2); /* 添加細邊框 */
   user-select: none; /* 防止意外選取文字 */
 }
