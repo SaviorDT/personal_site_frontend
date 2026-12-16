@@ -13,7 +13,7 @@ export default defineConfig({
     ],
     proxy: {
       '/api': {
-        target: 'http://backend.com',
+        target: 'http://backend',
         changeOrigin: false
       }
     },
@@ -25,27 +25,12 @@ export default defineConfig({
   },
   resolve: {
     alias: {
-      '@': path.resolve(__dirname, './src'),
+      '@': path.resolve(import.meta.dirname, './src'),
     }
   },
   build: {
     outDir: 'build',
     assetsDir: 'static',
-  },
-  esbuild: {
-    loader: 'jsx',
-    include: [
-      // 讓 .js 檔案也支援 JSX
-      'src/**/*.js',
-      'src/**/*.jsx'
-    ]
-  },
-  optimizeDeps: {
-    esbuildOptions: {
-      loader: {
-        '.js': 'jsx',
-      },
-    },
   },
   define: {
     // 只定義需要的環境變數，避免安全風險
@@ -55,12 +40,8 @@ export default defineConfig({
     globals: true,
     environment: 'jsdom',
     setupFiles: './src/setupTests.js',
-    poolOptions: {
-      forks: {
-        // Node 25+ 預設啟用 Web Storage，沒有 --localstorage-file 時 localStorage 為 undefined，
-        // 且會蓋過 jsdom 的實作；關掉它讓測試使用 jsdom 的 localStorage。
-        execArgv: ['--no-experimental-webstorage'],
-      },
-    },
+    // Node 25+ 預設啟用 Web Storage，沒有 --localstorage-file 時 localStorage 為 undefined，
+    // 且會蓋過 jsdom 的實作；關掉它讓測試使用 jsdom 的 localStorage。
+    execArgv: ['--no-experimental-webstorage'],
   }
 })

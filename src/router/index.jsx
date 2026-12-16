@@ -1,5 +1,5 @@
 import React from 'react';
-import { createBrowserRouter, Navigate } from 'react-router-dom';
+import { createBrowserRouter, Navigate } from 'react-router';
 import Layout from '@/Components/Layout/Layout';
 import Home from '@/Pages/Home/Home';
 import Articles from '@/Pages/Articles/Articles';
