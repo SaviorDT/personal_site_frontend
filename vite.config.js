@@ -13,7 +13,7 @@ export default defineConfig({
     ],
     proxy: {
       '/api': {
-        target: 'http://backend.com',
+        target: 'http://backend',
         changeOrigin: false
       }
     },
