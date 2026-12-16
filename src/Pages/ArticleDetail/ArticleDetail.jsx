@@ -1,5 +1,5 @@
 import React, { useState, useEffect } from 'react';
-import { useParams, useNavigate } from 'react-router-dom';
+import { useParams, useNavigate } from 'react-router';
 import { loadArticleComponent, getArticleMetadata } from '@/data/articles/frontendArticles.js';
 import { ROUTES } from '@/router/index.jsx';
 import ArticleContainer from './ArticleContainer/ArticleContainer';

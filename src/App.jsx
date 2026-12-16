@@ -1,5 +1,5 @@
 import React, { useEffect } from 'react';
-import { RouterProvider } from 'react-router-dom';
+import { RouterProvider } from 'react-router/dom';
 import { AuthProvider, useAuth } from '@/contexts/AuthContext';
 import AuthModal from '@/Components/AuthModal/AuthModal';
 import { router } from '@/router';

@@ -1,5 +1,5 @@
 import React, { useState, useEffect } from 'react';
-import { useParams, useNavigate } from 'react-router-dom';
+import { useParams, useNavigate } from 'react-router';
 import { loadProjectComponent } from '@/data/portfolio';
 import portfolioService from '@/services/portfolioService';
 import './ProjectDetail.css';

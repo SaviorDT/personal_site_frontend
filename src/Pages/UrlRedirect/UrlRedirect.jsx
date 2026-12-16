@@ -1,5 +1,5 @@
 import React, { useEffect, useState } from 'react';
-import { useParams, useLocation } from 'react-router-dom';
+import { useParams, useLocation } from 'react-router';
 import { useTranslation } from 'react-i18next';
 import apiClient from '@/services/apiClient';
 import apiConfig from '@/config/api';

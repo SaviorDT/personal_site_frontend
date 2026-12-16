@@ -1,5 +1,5 @@
 import React, { useState, useEffect } from 'react';
-import { useNavigate } from 'react-router-dom';
+import { useNavigate } from 'react-router';
 import ArticlesHeader from './ArticlesHeader/ArticlesHeader';
 import ArticlesFilters from './ArticlesFilters/ArticlesFilters';
 import ArticlesStats from './ArticlesStats/ArticlesStats';
