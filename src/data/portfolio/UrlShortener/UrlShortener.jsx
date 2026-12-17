@@ -1,4 +1,5 @@
 import React, { useState, useEffect } from 'react';
+import { buildAbsoluteUrl } from '@/utils/buildAbsoluteUrl';
 import urlShortenerService from './urlShortenerService';
 import './UrlShortener.css';
 
@@ -132,8 +133,7 @@ const UrlShortener = () => {
     const handleCopy = async (shortKey) => {
         try {
             // 以當前網域為基礎組合完整的短網址
-            const baseUrl = window.location.origin;
-            const fullUrl = `${baseUrl}/${shortKey}`;
+            const fullUrl = buildAbsoluteUrl(shortKey);
             await navigator.clipboard.writeText(fullUrl);
             setSuccess('已複製到剪貼簿！');
             setTimeout(() => setSuccess(''), 2000);

@@ -4,7 +4,7 @@
 
 import { vi } from 'vitest';
 import apiClient from '@/services/apiClient';
-import { uploadFile } from './fileService';
+import { uploadFile, getShareFileUrl } from './fileService';
 
 vi.mock('@/services/apiClient', () => ({
     default: {
@@ -142,4 +142,12 @@ test('fallback 之後又失敗：錯誤照常往外拋（不會無限重開 sess
 
     // 只重開一次 session（fallback 只做一次）
     expect(apiClient.post).toHaveBeenCalledTimes(1);
+});
+
+describe('getShareFileUrl', () => {
+    it('回傳以目前網域開頭的完整網址', () => {
+        const url = getShareFileUrl('abc');
+        expect(url.startsWith(`${window.location.origin}/api/`)).toBe(true);
+        expect(url.endsWith('/abc')).toBe(true);
+    });
 });

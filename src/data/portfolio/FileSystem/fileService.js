@@ -6,6 +6,7 @@
 
 import apiClient, { handleApiError } from '@/services/apiClient';
 import apiConfig from '@/config/api';
+import { buildAbsoluteUrl } from '@/utils/buildAbsoluteUrl';
 import i18n from 'i18next';
 import { createSegmentState, recordChunkSuccess, recordChunkFailure } from './uploadScheduler';
 import { createUploadQueueStore, createUploadQueue } from './uploadQueueState';
@@ -453,7 +454,7 @@ export const createShareCode = async (pathArr, name, expiresInSeconds) => {
     }
 };
 
-// 由 share code 組出可直接訪問（下載）該檔案的完整後端網址，供未縮短時直接複製使用
+// 由 share code 組出可直接訪問（下載）該檔案的完整後端網址（含網域），供未縮短時直接複製使用
 export const getShareFileUrl = (code) => {
-    return apiConfig.API_BASE_URL + `${EP.SHARE.DOWNLOAD_FILE}/${encodeURIComponent(code)}`;
+    return buildAbsoluteUrl(apiConfig.API_BASE_URL + `${EP.SHARE.DOWNLOAD_FILE}/${encodeURIComponent(code)}`);
 };

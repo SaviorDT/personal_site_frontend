@@ -2,6 +2,7 @@ import React, { useState } from 'react';
 import { useTranslation } from 'react-i18next';
 import ModalContainer from '@/Components/ModalContainer/ModalContainer';
 import urlShortenerService from '../UrlShortener/urlShortenerService';
+import { buildAbsoluteUrl } from '@/utils/buildAbsoluteUrl';
 import { createShareCode, getShareFileUrl } from './fileService';
 import './ShareModal.css';
 
@@ -19,10 +20,7 @@ const DEFAULT_DURATION = '7d';
 
 // 組出這個站慣用的短網址格式（跟 UrlShortener.jsx 的 handleCopy 一致）：
 // frontend 網域根路徑 + key，實際跳轉由 catch-all 路由的 UrlRedirect 頁面處理。
-const buildShortUrl = (key) => {
-    const baseUrl = window.location.origin;
-    return `${baseUrl}/${key}`;
-};
+const buildShortUrl = (key) => buildAbsoluteUrl(key);
 
 // 分享單一檔案的 Modal：詢問期限與是否縮短網址，送出後顯示可複製的連結。
 // entry 為 { type: 'file', name }；path 為所在資料夾的路徑陣列。
